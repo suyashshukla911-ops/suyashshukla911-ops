@@ -76,14 +76,14 @@
 <!-- ======================== FLAGSHIP BENTO GRID ======================== -->
 <h3 align="left"><code>&gt;_</code> Flagship Builds</h3>
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%">
       <a href="https://github.com/suyashshukla911-ops/rakshak_threat_detection">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/sentinel-ai-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/sentinel-ai-light.svg" />
-          <img alt="SentinelAI (Rakshak Core)" src="./assets/projects/sentinel-ai-dark.svg" width="100%" />
+          <img alt="SentinelAI (Rakshak Core)" src="./assets/projects/sentinel-ai-dark.svg" width="406" />
         </picture>
       </a>
     </td>
@@ -92,7 +92,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/trustgraph-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/trustgraph-light.svg" />
-          <img alt="India Candle AI (TrustGraph)" src="./assets/projects/trustgraph-dark.svg" width="100%" />
+          <img alt="India Candle AI (TrustGraph)" src="./assets/projects/trustgraph-dark.svg" width="406" />
         </picture>
       </a>
     </td>
@@ -103,7 +103,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/autonomous-hacks-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/autonomous-hacks-light.svg" />
-          <img alt="Document Classifier & Discrepancy Detector" src="./assets/projects/autonomous-hacks-dark.svg" width="100%" />
+          <img alt="Document Classifier & Discrepancy Detector" src="./assets/projects/autonomous-hacks-dark.svg" width="406" />
         </picture>
       </a>
     </td>
@@ -112,7 +112,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/phantom-droid-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/phantom-droid-light.svg" />
-          <img alt="Phantom-Droid Screen Share" src="./assets/projects/phantom-droid-dark.svg" width="100%" />
+          <img alt="Phantom-Droid Screen Share" src="./assets/projects/phantom-droid-dark.svg" width="406" />
         </picture>
       </a>
     </td>
@@ -123,7 +123,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/vtol-sim-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/vtol-sim-light.svg" />
-          <img alt="Tail-Sitting e-VTOL UAV Simulation" src="./assets/projects/vtol-sim-dark.svg" width="100%" />
+          <img alt="Tail-Sitting e-VTOL UAV Simulation" src="./assets/projects/vtol-sim-dark.svg" width="406" />
         </picture>
       </a>
     </td>
@@ -132,7 +132,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/aerostrike-chess-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/aerostrike-chess-light.svg" />
-          <img alt="AeroStrike Pinball & ChessMind AI" src="./assets/projects/aerostrike-chess-dark.svg" width="100%" />
+          <img alt="AeroStrike Pinball & ChessMind AI" src="./assets/projects/aerostrike-chess-dark.svg" width="406" />
         </picture>
       </a>
     </td>
@@ -160,20 +160,20 @@
 <h3 align="left"><code>&gt;_</code> Live GitHub Telemetry</h3>
 <p align="left"><sub>Self-generated daily via GitHub Actions — zero third-party card servers, zero rate-limit outages.</sub></p>
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/stats-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="./assets/generated/stats-light.svg" />
-        <img alt="GitHub Command Center Stats" src="./assets/generated/stats-dark.svg" width="100%" />
+        <img alt="GitHub Command Center Stats" src="./assets/generated/stats-dark.svg" width="408" />
       </picture>
     </td>
     <td width="50%">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/langs-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="./assets/generated/langs-light.svg" />
-        <img alt="Language Telemetry" src="./assets/generated/langs-dark.svg" width="100%" />
+        <img alt="Language Telemetry" src="./assets/generated/langs-dark.svg" width="408" />
       </picture>
     </td>
   </tr>
@@ -219,16 +219,16 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,ts,cpp,html,css,svelte,react,tailwind,fastapi,sqlite,mongodb&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,js,ts,cpp,html,css,svelte,react,tailwind,fastapi,sqlite,mongodb&perline=12&theme=light" />
-    <img alt="Languages and frameworks" src="https://skillicons.dev/icons?i=py,js,ts,cpp,html,css,svelte,react,tailwind,fastapi,sqlite,mongodb&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Ccpp%2Chtml%2Ccss%2Csvelte%2Creact%2Ctailwind%2Cfastapi%2Csqlite%2Cmongodb&amp;perline=12&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Ccpp%2Chtml%2Ccss%2Csvelte%2Creact%2Ctailwind%2Cfastapi%2Csqlite%2Cmongodb&amp;perline=12&amp;theme=light" />
+    <img alt="Languages and frameworks" src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Ccpp%2Chtml%2Ccss%2Csvelte%2Creact%2Ctailwind%2Cfastapi%2Csqlite%2Cmongodb&amp;perline=12&amp;theme=dark" />
   </picture>
 </p>
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,arduino,androidstudio,java,kotlin,firebase,sklearn&perline=11&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,arduino,androidstudio,java,kotlin,firebase,sklearn&perline=11&theme=light" />
-    <img alt="Tools, cloud, mobile, and hardware" src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,arduino,androidstudio,java,kotlin,firebase,sklearn&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithub%2Clinux%2Cvscode%2Carduino%2Candroidstudio%2Cjava%2Ckotlin%2Cfirebase%2Csklearn&amp;perline=11&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithub%2Clinux%2Cvscode%2Carduino%2Candroidstudio%2Cjava%2Ckotlin%2Cfirebase%2Csklearn&amp;perline=11&amp;theme=light" />
+    <img alt="Tools, cloud, mobile, and hardware" src="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithub%2Clinux%2Cvscode%2Carduino%2Candroidstudio%2Cjava%2Ckotlin%2Cfirebase%2Csklearn&amp;perline=11&amp;theme=dark" />
   </picture>
 </p>
 
