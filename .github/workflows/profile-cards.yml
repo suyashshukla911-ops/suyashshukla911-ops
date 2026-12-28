@@ -40,6 +40,7 @@ jobs:
           git add assets/generated/
           if ! git diff --staged --quiet; then
             git commit -m "chore(telemetry): refresh live GitHub SVG cards"
+            git pull --rebase --autostash origin main
             git push
           else
             echo "No telemetry changes to commit."

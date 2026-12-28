@@ -36,6 +36,7 @@ jobs:
           git add profile-3d-contrib/
           if ! git diff --staged --quiet; then
             git commit -m "chore(3d-contrib): update isometric contribution city"
+            git pull --rebase --autostash origin main
             git push
           else
             echo "No 3D contrib changes to commit."
