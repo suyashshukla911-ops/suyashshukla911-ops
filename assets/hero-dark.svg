@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 272" width="100%" height="100%" role="img" aria-label="Suyash Shukla — Cybersecurity and AI Engineer">
+  <defs>
+    <linearGradient id="bgGrad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A0F"/>
+      <stop offset="55%" stop-color="#0B1018"/>
+      <stop offset="100%" stop-color="#070A0F"/>
+    </linearGradient>
+    <radialGradient id="orbCyan-dark" cx="82%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#59E6FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#59E6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet-dark" cx="22%" cy="88%" r="46%">
+      <stop offset="0%" stop-color="#A695FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A695FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F8FC"/>
+      <stop offset="58%" stop-color="#59E6FF"/>
+      <stop offset="100%" stop-color="#A695FF"/>
+    </linearGradient>
+    <linearGradient id="barGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#59E6FF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#59E6FF"/>
+      <stop offset="68%" stop-color="#A695FF"/>
+      <stop offset="100%" stop-color="#A695FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#59E6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#59E6FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#59E6FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#273548" stroke-width="0.6" stroke-opacity="0.14"/>
+    </pattern>
+    <clipPath id="cardClip-dark">
+      <rect x="1" y="1" width="828" height="270" rx="16"/>
+    </clipPath>
+    <style>
+      .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .node-a { animation: driftA 6.5s ease-in-out infinite; }
+      .node-b { animation: driftB 7.8s ease-in-out infinite; }
+      .edge { animation: edgeGlow 5s ease-in-out infinite; }
+      .ring-cw { animation: spinCW 28s linear infinite; transform-origin: 692px 134px; }
+      .ring-ccw { animation: spinCCW 20s linear infinite; transform-origin: 692px 134px; }
+      .scan { animation: scanMove 9s ease-in-out infinite; }
+      .beam { animation: beamSlide 5.5s ease-in-out infinite; }
+      .caret { animation: blink 1.05s steps(1) infinite; }
+      .role1 { animation: roleCycle1 12s infinite; }
+      .role2 { animation: roleCycle2 12s infinite; }
+      .role3 { animation: roleCycle3 12s infinite; }
+      .role4 { animation: roleCycle4 12s infinite; }
+      @keyframes pulseDot {
+        0%, 100% { transform: scale(1); opacity: 0.9; }
+        50% { transform: scale(2.1); opacity: 0.15; }
+      }
+      @keyframes driftA {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.9; }
+        50% { transform: translate(3px, -5px); opacity: 0.55; }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.7; }
+        50% { transform: translate(-4px, 4px); opacity: 1; }
+      }
+      @keyframes edgeGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes scanMove {
+        0% { transform: translateX(-240px); }
+        50% { transform: translateX(880px); }
+        100% { transform: translateX(-240px); }
+      }
+      @keyframes beamSlide {
+        0% { transform: translateX(-320px); }
+        100% { transform: translateX(860px); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes roleCycle1 {
+        0%, 20% { opacity: 1; transform: translateY(0px); }
+        24%, 96% { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes roleCycle2 {
+        0%, 24% { opacity: 0; transform: translateY(6px); }
+        28%, 45% { opacity: 1; transform: translateY(0px); }
+        49%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes roleCycle3 {
+        0%, 49% { opacity: 0; transform: translateY(6px); }
+        53%, 70% { opacity: 1; transform: translateY(0px); }
+        74%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes roleCycle4 {
+        0%, 74% { opacity: 0; transform: translateY(6px); }
+        78%, 95% { opacity: 1; transform: translateY(0px); }
+        99%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip-dark)">
+    <rect x="0" y="0" width="830" height="272" fill="url(#bgGrad-dark)"/>
+    <rect x="0" y="0" width="830" height="272" fill="url(#grid-dark)"/>
+    <rect x="0" y="0" width="830" height="272" fill="url(#orbCyan-dark)"/>
+    <rect x="0" y="0" width="830" height="272" fill="url(#orbViolet-dark)"/>
+
+    <!-- Subtle radar scan sweep -->
+    <rect class="scan" x="0" y="0" width="180" height="272" fill="url(#sweepGrad-dark)"/>
+
+    <!-- Constellation network -->
+    <g><line x1="540" y1="48" x2="612" y2="34" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.00s"/><line x1="612" y1="34" x2="686" y2="56" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.45s"/><line x1="686" y1="56" x2="764" y2="40" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.90s"/><line x1="764" y1="40" x2="798" y2="98" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.35s"/><line x1="798" y1="98" x2="734" y2="122" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.80s"/><line x1="734" y1="122" x2="650" y2="108" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:2.25s"/><line x1="650" y1="108" x2="574" y2="118" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:2.70s"/><line x1="574" y1="118" x2="540" y2="48" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.00s"/><line x1="686" y1="56" x2="734" y2="122" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.45s"/><line x1="612" y1="34" x2="650" y2="108" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.90s"/><line x1="650" y1="108" x2="600" y2="186" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.35s"/><line x1="574" y1="118" x2="600" y2="186" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.80s"/><line x1="734" y1="122" x2="692" y2="198" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:2.25s"/><line x1="650" y1="108" x2="692" y2="198" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:2.70s"/><line x1="798" y1="98" x2="776" y2="178" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.00s"/><line x1="734" y1="122" x2="776" y2="178" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.45s"/><line x1="692" y1="198" x2="776" y2="178" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.90s"/><line x1="692" y1="198" x2="742" y2="238" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.35s"/><line x1="776" y1="178" x2="742" y2="238" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.80s"/><line x1="600" y1="186" x2="632" y2="240" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:2.25s"/><line x1="692" y1="198" x2="632" y2="240" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:2.70s"/><line x1="742" y1="238" x2="632" y2="240" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.00s"/><line x1="600" y1="186" x2="518" y2="214" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.45s"/><line x1="574" y1="118" x2="468" y2="72" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:0.90s"/><line x1="540" y1="48" x2="468" y2="72" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.35s"/><line x1="88" y1="228" x2="164" y2="248" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:1.80s"/><line x1="88" y1="228" x2="42" y2="174" stroke="#59E6FF" stroke-width="1" stroke-opacity="0.18" class="edge" style="animation-delay:2.25s"/></g>
+    <g><g class="node-a" style="animation-delay:0.00s"><circle cx="540" cy="48" r="7.8" fill="#59E6FF" opacity="0.16"/><circle cx="540" cy="48" r="3.0" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:0.70s"><circle cx="612" cy="34" r="5.7" fill="#A695FF" opacity="0.16"/><circle cx="612" cy="34" r="2.2" fill="#A695FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:1.30s"><circle cx="686" cy="56" r="7.3" fill="#59E6FF" opacity="0.16"/><circle cx="686" cy="56" r="2.8" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:0.40s"><circle cx="764" cy="40" r="5.7" fill="#A695FF" opacity="0.16"/><circle cx="764" cy="40" r="2.2" fill="#A695FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:1.90s"><circle cx="798" cy="98" r="7.8" fill="#59E6FF" opacity="0.16"/><circle cx="798" cy="98" r="3.0" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:0.90s"><circle cx="734" cy="122" r="6.2" fill="#A695FF" opacity="0.16"/><circle cx="734" cy="122" r="2.4" fill="#A695FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:2.10s"><circle cx="650" cy="108" r="5.2" fill="#59E6FF" opacity="0.16"/><circle cx="650" cy="108" r="2.0" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:1.50s"><circle cx="574" cy="118" r="6.8" fill="#A695FF" opacity="0.16"/><circle cx="574" cy="118" r="2.6" fill="#A695FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:0.30s"><circle cx="600" cy="186" r="6.2" fill="#59E6FF" opacity="0.16"/><circle cx="600" cy="186" r="2.4" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:1.10s"><circle cx="692" cy="198" r="7.8" fill="#A695FF" opacity="0.16"/><circle cx="692" cy="198" r="3.0" fill="#A695FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:1.70s"><circle cx="776" cy="178" r="5.7" fill="#59E6FF" opacity="0.16"/><circle cx="776" cy="178" r="2.2" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:0.60s"><circle cx="742" cy="238" r="6.8" fill="#A695FF" opacity="0.16"/><circle cx="742" cy="238" r="2.6" fill="#A695FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:2.30s"><circle cx="632" cy="240" r="5.2" fill="#59E6FF" opacity="0.16"/><circle cx="632" cy="240" r="2.0" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:1.40s"><circle cx="518" cy="214" r="5.7" fill="#A695FF" opacity="0.16"/><circle cx="518" cy="214" r="2.2" fill="#A695FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:2.00s"><circle cx="468" cy="72" r="4.7" fill="#59E6FF" opacity="0.16"/><circle cx="468" cy="72" r="1.8" fill="#59E6FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:0.50s"><circle cx="88" cy="228" r="4.7" fill="#59E6FF" opacity="0.16"/><circle cx="88" cy="228" r="1.8" fill="#59E6FF" opacity="0.92"/></g><g class="node-a" style="animation-delay:1.20s"><circle cx="164" cy="248" r="4.2" fill="#A695FF" opacity="0.16"/><circle cx="164" cy="248" r="1.6" fill="#A695FF" opacity="0.92"/></g><g class="node-b" style="animation-delay:2.20s"><circle cx="42" cy="174" r="4.2" fill="#A695FF" opacity="0.16"/><circle cx="42" cy="174" r="1.6" fill="#A695FF" opacity="0.92"/></g></g>
+
+    <!-- Orbital cyber hexagon emblem -->
+    <g opacity="0.88">
+      <circle class="ring-cw" cx="692" cy="134" r="68" fill="none" stroke="#59E6FF" stroke-width="1" stroke-dasharray="10 10 2 10" stroke-opacity="0.38"/>
+      <circle class="ring-ccw" cx="692" cy="134" r="46" fill="none" stroke="#A695FF" stroke-width="1.2" stroke-dasharray="18 8 4 8" stroke-opacity="0.48"/>
+      <polygon points="738.8,107.0 738.8,161.0 692.0,188.0 645.2,161.0 645.2,107.0 692.0,80.0" fill="#101722" fill-opacity="0.58" stroke="#59E6FF" stroke-width="1.2" stroke-opacity="0.65"/>
+      <polygon points="724.0,115.5 724.0,152.5 692.0,171.0 660.0,152.5 660.0,115.5 692.0,97.0" fill="none" stroke="#A695FF" stroke-width="1" stroke-opacity="0.55"/>
+      <!-- Shield + core mark -->
+      <path d="M692 112 L708 119 V134 C708 145 701 153 692 157 C683 153 676 145 676 134 V119 Z" fill="#0D1A24" stroke="#59E6FF" stroke-width="1.8"/>
+      <path d="M686 134 L690.5 138.5 L699 129.5" fill="none" stroke="#59D68A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="792" y="34" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#748397">SYS://2026</text>
+
+    <!-- Top status badge -->
+    <g transform="translate(38, 30)">
+      <rect width="318" height="26" rx="13" fill="#0D1A24" stroke="#395674" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#59D68A" class="pulse-dot"/>
+      <circle cx="15" cy="13" r="3.4" fill="#59D68A"/>
+      <text x="27" y="16.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.9" fill="#59E6FF">SEEKING CYBERSECURITY &amp; AI INTERNSHIPS</text>
+    </g>
+
+    <!-- Name wordmark -->
+    <text x="38" y="114" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2" fill="url(#nameGrad-dark)">SUYASH SHUKLA</text>
+
+    <!-- Cycling typed role subtitle -->
+    <text x="38" y="145" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#A695FF">&gt;_</text>
+    <g font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#F5F8FC">
+      <text x="62" y="145" class="role1">Cybersecurity &amp; AI Systems Engineer<tspan class="caret" fill="#59E6FF"> _</tspan></text>
+      <text x="62" y="145" class="role2" opacity="0">Autonomous SOC · Validated LLM Pipelines<tspan class="caret" fill="#59E6FF"> _</tspan></text>
+      <text x="62" y="145" class="role3" opacity="0">Embedded IoT · e-VTOL Sim · FinTech AI<tspan class="caret" fill="#59E6FF"> _</tspan></text>
+      <text x="62" y="145" class="role4" opacity="0">Top 40 / 700 · Autonomous Agentic Hacks<tspan class="caret" fill="#59E6FF"> _</tspan></text>
+    </g>
+
+    <!-- Concise value proposition -->
+    <text x="38" y="176" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#AAB7C6">From edge sensors &amp; e-VTOL control to autonomous SOC pipelines.</text>
+
+    <!-- Pills row -->
+    <g transform="translate(38, 200)"><rect width="180" height="28" rx="14" fill="#111A26" stroke="#273548" stroke-width="1"/><circle cx="15" cy="14" r="3.5" fill="#59E6FF"/><text x="27" y="17.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#AAB7C6">M.Sc. AI &amp; Cyber · SJU</text></g><g transform="translate(228, 200)"><rect width="172" height="28" rx="14" fill="#111A26" stroke="#273548" stroke-width="1"/><circle cx="15" cy="14" r="3.5" fill="#A695FF"/><text x="27" y="17.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#AAB7C6">Cyber HEX · Tech Lead</text></g><g transform="translate(410, 200)"><rect width="168" height="28" rx="14" fill="#111A26" stroke="#273548" stroke-width="1"/><circle cx="15" cy="14" r="3.5" fill="#59D68A"/><text x="27" y="17.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#AAB7C6">IEEE RAS · Logistics</text></g><g transform="translate(588, 200)"><rect width="124" height="28" rx="14" fill="#111A26" stroke="#273548" stroke-width="1"/><circle cx="15" cy="14" r="3.5" fill="#F5C76A"/><text x="27" y="17.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#AAB7C6">Bengaluru, IN</text></g>
+
+    <!-- Bottom corner label -->
+    <text x="792" y="250" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#748397">PORTFOLIO · GITHUB · BENGALURU</text>
+
+    <!-- Subtle accent bar -->
+    <rect x="0" y="268" width="830" height="4" fill="#151F2B"/>
+    <rect class="beam" x="0" y="268" width="280" height="4" rx="2" fill="url(#barGrad-dark)"/>
+  </g>
+
+  <rect x="1" y="1" width="828" height="270" rx="16" fill="none" stroke="#273548" stroke-width="1.2"/>
+</svg>

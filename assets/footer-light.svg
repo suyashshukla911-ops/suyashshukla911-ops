@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 98" width="100%" height="100%" role="img" aria-label="Footer banner">
+  <defs>
+    <linearGradient id="fw1-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#167F88" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#76658F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#167F88" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="fw2-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#76658F" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#167F88" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#76658F" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="fclip-light">
+      <rect x="1" y="1" width="828" height="96" rx="14"/>
+    </clipPath>
+    <style>
+      .wave-a { animation: waveSlide 12s ease-in-out infinite; }
+      .wave-b { animation: waveSlideR 16s ease-in-out infinite; }
+      @keyframes waveSlide {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-28px); }
+      }
+      @keyframes waveSlideR {
+        0%, 100% { transform: translateX(-22px); }
+        50% { transform: translateX(10px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fclip-light)">
+    <rect x="0" y="0" width="830" height="98" fill="#F2EBDD"/>
+    <path class="wave-a" d="M-40 68 C 120 38, 260 92, 420 62 C 580 32, 720 86, 900 54 L900 110 L-40 110 Z" fill="url(#fw1-light)"/>
+    <path class="wave-b" d="M-40 76 C 140 94, 300 44, 460 72 C 620 96, 760 48, 900 68 L900 110 L-40 110 Z" fill="url(#fw2-light)"/>
+    <text x="415" y="42" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#29241E">Let&#39;s build something resilient, intelligent, and hard to break.</text>
+    <text x="415" y="64" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" letter-spacing="0.8" fill="#7A6F61">CYBERSECURITY  ·  ARTIFICIAL INTELLIGENCE  ·  EMBEDDED SYSTEMS  ·  BENGALURU</text>
+  </g>
+
+  <rect x="1" y="1" width="828" height="96" rx="14" fill="none" stroke="#D2C1AC" stroke-width="1.1"/>
+</svg>

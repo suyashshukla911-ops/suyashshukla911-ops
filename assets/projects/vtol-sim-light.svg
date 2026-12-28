@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 186" width="100%" height="100%" role="img" aria-label="Tail-Sitting e-VTOL UAV">
+  <defs>
+    <linearGradient id="pc-vtol-sim-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6EFE3"/>
+    </linearGradient>
+    <radialGradient id="pg-vtol-sim-light" cx="92%" cy="8%" r="55%">
+      <stop offset="0%" stop-color="#167F88" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#167F88" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pclip-vtol-sim-light">
+      <rect x="1" y="1" width="404" height="184" rx="14"/>
+    </clipPath>
+    <style>
+      .ping-vtol-sim { animation: pPulse 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pPulse {
+        0%, 100% { opacity: 0.7; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.12); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#pclip-vtol-sim-light)">
+    <rect x="0" y="0" width="406" height="186" fill="url(#pc-vtol-sim-light)"/>
+    <rect x="0" y="0" width="406" height="186" fill="url(#pg-vtol-sim-light)"/>
+    <rect x="0" y="0" width="406" height="3" fill="#167F88" opacity="0.88"/>
+
+    <!-- Icon box -->
+    <rect x="20" y="18" width="38" height="38" rx="10" fill="#E7F3F2" stroke="#B39D82" stroke-width="1"/>
+    <g transform="translate(27, 25)"><path d="M12 3L15 11L21 15L19.5 17L13.8 14.5L12.8 19.5L15 21H9L11.2 19.5L10.2 14.5L4.5 17L3 15L9 11L12 3Z" fill="none" stroke="#167F88" stroke-width="1.6" stroke-linejoin="round"/></g>
+
+    <!-- Eyebrow -->
+    <text x="70" y="34" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#167F88">AEROSPACE · SIMULATION</text>
+    <!-- Title -->
+    <text x="70" y="53" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#29241E">Tail-Sitting e-VTOL UAV</text>
+
+    <!-- Top-right badge -->
+    <rect x="306" y="16" width="80" height="20" rx="10" fill="#F2EBDD" stroke="#167F88" stroke-width="0.9" stroke-opacity="0.7"/>
+    <text x="346.2" y="29.4" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.7" font-weight="700" letter-spacing="0.5" fill="#167F88">FEATURED</text>
+
+    <!-- Description -->
+    <text x="20" y="84" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="12.2" fill="#52493E">Python flight dynamics with closed-loop control,</text>
+    <text x="20" y="101" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="12.2" fill="#52493E">FSM mission manager &amp; wind disturbance modeling.</text>
+
+    <!-- Metric line -->
+    <line x1="20" y1="114" x2="386" y2="114" stroke="#D2C1AC" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <circle cx="24" cy="129" r="3" fill="#167F88" class="ping-vtol-sim"/>
+    <text x="34" y="132.5" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.9" font-weight="500" fill="#29241E">CSV / XFL flight logging · BSERC Internship</text>
+
+    <!-- Tags -->
+    <g transform="translate(20, 144)"><rect width="59" height="22" rx="6" fill="#EFE5D6" stroke="#D2C1AC" stroke-width="0.9"/><text x="29.4" y="14.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#52493E">Python</text></g><g transform="translate(85, 144)"><rect width="66" height="22" rx="6" fill="#EFE5D6" stroke="#D2C1AC" stroke-width="0.9"/><text x="32.8" y="14.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#52493E">Control</text></g><g transform="translate(157, 144)"><rect width="66" height="22" rx="6" fill="#EFE5D6" stroke="#D2C1AC" stroke-width="0.9"/><text x="32.8" y="14.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#52493E">Physics</text></g>
+
+    <!-- Corner arrow -->
+    <text x="386" y="160" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#167F88">↗</text>
+  </g>
+
+  <rect x="1" y="1" width="404" height="184" rx="14" fill="none" stroke="#D2C1AC" stroke-width="1.2"/>
+</svg>

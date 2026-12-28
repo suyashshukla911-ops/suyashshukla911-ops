@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 20" width="100%" height="100%" role="presentation">
+  <defs>
+    <linearGradient id="divLine-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D2C1AC" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#D2C1AC" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#167F88" stop-opacity="0.9"/>
+      <stop offset="82%" stop-color="#D2C1AC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#D2C1AC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bead-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#167F88" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#167F88"/>
+      <stop offset="100%" stop-color="#76658F" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .glider { animation: glide 4.8s ease-in-out infinite; }
+      @keyframes glide {
+        0% { transform: translateX(-140px); }
+        50% { transform: translateX(830px); }
+        100% { transform: translateX(-140px); }
+      }
+    </style>
+  </defs>
+  <rect x="0" y="9" width="830" height="1.5" fill="url(#divLine-light)"/>
+  <rect class="glider" x="0" y="8" width="120" height="3.5" rx="2" fill="url(#bead-light)"/>
+  <circle cx="415" cy="9.8" r="2.6" fill="#76658F" opacity="0.85"/>
+</svg>

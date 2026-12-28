@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 256" width="100%" height="100%" role="img" aria-label="Suyash Shukla terminal profile">
+  <defs>
+    <clipPath id="termClip-light">
+      <rect x="1" y="1" width="828" height="254" rx="14"/>
+    </clipPath>
+    <style>
+      .tl { opacity: 1; animation: linePulse 4.5s ease-in-out infinite; }
+      .cursor { animation: curBlink 1.1s steps(1) infinite; }
+      .sweep-hand { animation: radarSpin 5.5s linear infinite; transform-origin: 715px 96px; }
+      @keyframes linePulse {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
+      }
+      @keyframes curBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes radarSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termClip-light)">
+    <rect x="0" y="0" width="830" height="256" fill="#FFFFFF"/>
+    <!-- Title bar -->
+    <rect x="0" y="0" width="830" height="36" fill="#EAE0D0"/>
+    <line x1="0" y1="36" x2="830" y2="36" stroke="#D2C1AC" stroke-width="1"/>
+    <circle cx="22" cy="18" r="5.2" fill="#B83B48" opacity="0.88"/>
+    <circle cx="39" cy="18" r="5.2" fill="#9A6B16" opacity="0.88"/>
+    <circle cx="56" cy="18" r="5.2" fill="#247A4B" opacity="0.88"/>
+    <text x="415" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#7A6F61">suyash@cyber-hex: ~/profile — zsh</text>
+    <text x="808" y="22" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#247A4B">● ONLINE</text>
+
+    <!-- Terminal lines -->
+    <text x="26" y="66" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.00s"><tspan fill="#247A4B">$</tspan> <tspan fill="#29241E">whoami --full</tspan></text><text x="26" y="83" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.14s"><tspan fill="#167F88">Suyash Shukla</tspan> <tspan fill="#7A6F61">|</tspan> <tspan fill="#52493E">M.Sc. AI &amp; Cybersecurity · St. Joseph&#39;s University, Bengaluru</tspan></text><text x="26" y="98.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.28s"><tspan fill="#247A4B">$</tspan> <tspan fill="#29241E">cat profile.json</tspan></text><text x="26" y="115.8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.42s"><tspan fill="#7A6F61">{</tspan></text><text x="42" y="131.6" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.56s"><tspan fill="#76658F">&quot;role&quot;</tspan><tspan fill="#7A6F61">:</tspan> <tspan fill="#29241E">&quot;Cybersecurity &amp; AI Intern @ Thaejus Aerodyne&quot;</tspan><tspan fill="#7A6F61">,</tspan></text><text x="42" y="147.4" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.70s"><tspan fill="#76658F">&quot;background&quot;</tspan><tspan fill="#7A6F61">:</tspan> <tspan fill="#29241E">&quot;B.Sc. Electronics &amp; CS · PLC/HMI · ESP32 · SOC&quot;</tspan><tspan fill="#7A6F61">,</tspan></text><text x="42" y="163.20000000000002" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.84s"><tspan fill="#76658F">&quot;leadership&quot;</tspan><tspan fill="#7A6F61">:</tspan> <tspan fill="#29241E">[&quot;IEEE RAS Logistics Head&quot;, &quot;Cyber HEX Tech Lead&quot;]</tspan><tspan fill="#7A6F61">,</tspan></text><text x="42" y="179.00000000000003" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:0.98s"><tspan fill="#76658F">&quot;highlight&quot;</tspan><tspan fill="#7A6F61">:</tspan> <tspan fill="#9A6B16">&quot;Top 40 / 700 · Autonomous Hacks Agentic Hackathon&quot;</tspan></text><text x="26" y="194.80000000000004" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:1.12s"><tspan fill="#7A6F61">}</tspan></text><text x="26" y="210.60000000000005" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:1.26s"><tspan fill="#247A4B">$</tspan> <tspan fill="#29241E">./mission --focus</tspan></text><text x="26" y="227.60000000000005" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" class="tl" style="animation-delay:1.40s"><tspan fill="#167F88">-&gt;</tspan> <tspan fill="#52493E">Analyze traffic, validate LLM reasoning &amp; ship resilient end-to-end systems.</tspan></text>
+    <text x="26" y="245.40000000000006" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2" fill="#247A4B">$</text>
+    <rect x="39" y="235.40000000000006" width="7" height="12" rx="1" fill="#167F88" class="cursor"/>
+
+    <!-- Vertical separator -->
+    <line x1="618" y1="48" x2="618" y2="242" stroke="#D2C1AC" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Right panel: mini SOC radar -->
+    <text x="715" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" letter-spacing="1.4" fill="#7A6F61">DOMAIN SIGNAL</text>
+    <circle cx="715" cy="96" r="32" fill="#F2EBDD" stroke="#D2C1AC" stroke-width="1"/>
+    <circle cx="715" cy="96" r="21" fill="none" stroke="#D2C1AC" stroke-width="0.9" stroke-dasharray="3 3"/>
+    <circle cx="715" cy="96" r="10" fill="none" stroke="#167F88" stroke-width="0.8" stroke-opacity="0.5"/>
+    <line x1="683" y1="96" x2="747" y2="96" stroke="#D2C1AC" stroke-width="0.7"/>
+    <line x1="715" y1="64" x2="715" y2="128" stroke="#D2C1AC" stroke-width="0.7"/>
+    <g class="sweep-hand">
+      <path d="M715 96 L715 64 A32 32 0 0 1 739 75 Z" fill="#167F88" opacity="0.22"/>
+      <line x1="715" y1="96" x2="715" y2="64" stroke="#167F88" stroke-width="1.4"/>
+    </g>
+    <circle cx="728" cy="84" r="2.6" fill="#247A4B"/>
+    <circle cx="702" cy="108" r="2.2" fill="#76658F"/>
+    <circle cx="732" cy="106" r="2.0" fill="#9A6B16"/>
+    <circle cx="715" cy="96" r="2.5" fill="#167F88"/>
+
+    <!-- Signal bars -->
+    <text x="638" y="152" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#7A6F61">AI / ML</text><text x="792" y="152" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#167F88">90%</text><rect x="638" y="156" width="154" height="5" rx="2.5" fill="#F0E6D6"/><rect x="638" y="156" width="138" height="5" rx="2.5" fill="#167F88" opacity="0.9"/><text x="638" y="174" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#7A6F61">CYBER / SOC</text><text x="792" y="174" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#76658F">84%</text><rect x="638" y="178" width="154" height="5" rx="2.5" fill="#F0E6D6"/><rect x="638" y="178" width="129" height="5" rx="2.5" fill="#76658F" opacity="0.9"/><text x="638" y="196" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#7A6F61">BACKEND / PY</text><text x="792" y="196" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#247A4B">86%</text><rect x="638" y="200" width="154" height="5" rx="2.5" fill="#F0E6D6"/><rect x="638" y="200" width="132" height="5" rx="2.5" fill="#247A4B" opacity="0.9"/><text x="638" y="218" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#7A6F61">IOT / EMBED</text><text x="792" y="218" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#9A6B16">72%</text><rect x="638" y="222" width="154" height="5" rx="2.5" fill="#F0E6D6"/><rect x="638" y="222" width="110" height="5" rx="2.5" fill="#9A6B16" opacity="0.9"/>
+  </g>
+
+  <rect x="1" y="1" width="828" height="254" rx="14" fill="none" stroke="#D2C1AC" stroke-width="1.2"/>
+</svg>
