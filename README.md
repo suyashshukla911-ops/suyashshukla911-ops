@@ -3,9 +3,9 @@
 <!-- ======================== HERO BANNER ======================== -->
 <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Suyash Shukla — Cybersecurity & AI Engineer" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v2-light.svg" />
+    <img alt="Suyash Shukla — Cybersecurity & AI Engineer" src="./assets/hero-v2-dark.svg" width="100%" />
   </picture>
 </a>
 
@@ -372,9 +372,9 @@
 
 <!-- ======================== CINEMATIC FOOTER & CTA GRID ======================== -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Let's build something resilient, intelligent, and hard to break." src="./assets/footer-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-v2-light.svg" />
+  <img alt="Let's build something resilient, intelligent, and hard to break." src="./assets/footer-v2-dark.svg" width="100%" />
 </picture>
 
 <table width="100%">
