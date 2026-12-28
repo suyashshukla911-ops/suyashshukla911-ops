@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 68" width="100%" height="100%" role="img" aria-label="DIRECT EMAIL">
+  <rect x="1" y="1" width="266" height="66" rx="12" fill="#FFFFFF" stroke="#D2C1AC" stroke-width="1.2"/>
+  <rect x="14" y="1" width="52" height="2.8" rx="1.4" fill="#247A4B"/>
+  <rect x="14" y="16" width="36" height="36" rx="9" fill="#E7F3F2" stroke="#247A4B" stroke-opacity="0.48" stroke-width="1"/>
+  <g transform="translate(20, 22)"><rect x="4" y="6.5" width="16" height="11" rx="2" fill="none" stroke="#247A4B" stroke-width="1.6"/><path d="M5 7.5L12 12.6L19 7.5" fill="none" stroke="#247A4B" stroke-width="1.5" stroke-linejoin="round"/></g>
+  <text x="61" y="27" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.4" font-weight="700" letter-spacing="0.8" fill="#247A4B">DIRECT EMAIL</text>
+  <text x="61" y="42" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#29241E">suyash.shukla911@</text>
+  <text x="61" y="55" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6" fill="#7A6F61">gmail.com · Open to collab</text>
+  <text x="252" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#247A4B">↗</text>
+</svg>

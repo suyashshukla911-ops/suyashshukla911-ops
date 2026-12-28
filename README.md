@@ -56,6 +56,18 @@
 
 <br />
 
+<!-- ======================== INSIDE THE LAB (ANIMATED WORKSHOP) ======================== -->
+<h3 align="left"><code>&gt;_</code> Inside the Lab</h3>
+<a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/workshop-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/workshop-light.svg" />
+    <img alt="Suyash Shukla's animated electronics and AI workshop" src="./assets/workshop-dark.svg" width="100%" />
+  </picture>
+</a>
+
+<br />
+
 <!-- ======================== ENGINEERING PILLARS ======================== -->
 <h3 align="left"><code>&gt;_</code> Engineering Pillars</h3>
 
@@ -295,35 +307,42 @@
 </table>
 
 <!-- ======================== CREDENTIALS, EXPERIENCE & RECOGNITION ======================== -->
-<h3 align="left"><code>&gt;_</code> Credentials &amp; Leadership</h3>
+<h3 align="left"><code>&gt;_</code> Achievements &amp; Leadership</h3>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <b>Leadership &amp; Recognition</b>
-      <ul>
-        <li><b>IEEE RAS</b> — Head of Logistics <sub>(2026 – Present)</sub></li>
-        <li><b>Cyber HEX</b> — Technical Lead <sub>(2026 – Present)</sub></li>
-        <li><b>Autonomous Hacks</b> — Top 40 / 700 (solo build)</li>
-        <li><b>National Award Winner</b> — Video Editing</li>
-        <li><b>Chanakya (Pleiades Paradox)</b> — Event Judge <sub>(2026)</sub></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <b>Verified Certifications</b>
-      <ul>
-        <li><a href="https://isrolms.iirs.gov.in/mod/customcert/verify_certificate.php?code=ovnfzLaDFy&qrcode=1"><b>ISRO / IIRS</b> — AI/ML for Geodata Analytics</a></li>
-        <li><a href="https://skillshop.credential.net/c010cb74-9aaa-4399-b0f1-ddb6bd44b176"><b>Google</b> — Google Analytics Certification</a></li>
-        <li><a href="https://www.guvi.in/verify-certificate?id=11064718v5iNH40PbK"><b>GUVI × HCL</b> — Workshops &amp; Courses</a></li>
-        <li><b>EY × Microsoft</b> — AI &amp; Sustainability</li>
-        <li><b>BIS</b> — Technical Session <sub>(SCMD/TS/C/2025/126/025)</sub></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/achievements-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/achievements-light.svg" />
+  <img alt="Achievements and leadership trophy shelf" src="./assets/achievements-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<p align="left">
+  <a href="https://isrolms.iirs.gov.in/mod/customcert/verify_certificate.php?code=ovnfzLaDFy&amp;qrcode=1">
+    <img alt="ISRO / IIRS" src="https://img.shields.io/badge/ISRO_%2F_IIRS-AI%2FML_GEODATA-59E6FF?style=flat-square&amp;labelColor=101722" />
+  </a>
+  <a href="https://skillshop.credential.net/c010cb74-9aaa-4399-b0f1-ddb6bd44b176">
+    <img alt="Google Analytics" src="https://img.shields.io/badge/GOOGLE-ANALYTICS_CERT-59D68A?style=flat-square&amp;labelColor=101722&amp;logo=google&amp;logoColor=59D68A" />
+  </a>
+  <a href="https://www.guvi.in/verify-certificate?id=11064718v5iNH40PbK">
+    <img alt="GUVI x HCL" src="https://img.shields.io/badge/GUVI_%C3%97_HCL-VERIFIED-A695FF?style=flat-square&amp;labelColor=101722" />
+  </a>
+  <img alt="EY x Microsoft" src="https://img.shields.io/badge/EY_%C3%97_MICROSOFT-AI_%26_SUSTAINABILITY-F5C76A?style=flat-square&amp;labelColor=101722" />
+  <img alt="BIS" src="https://img.shields.io/badge/BIS-TRANSFORMERS_2025-18BEDA?style=flat-square&amp;labelColor=101722" />
+</p>
+
+<br />
+
+<h3 align="left"><code>&gt;_</code> Engineering Journey</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-map-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/experience-map-light.svg" />
+  <img alt="Visual engineering journey across 11 internships and roles" src="./assets/experience-map-dark.svg" width="100%" />
+</picture>
 
 <details>
-  <summary><b>Experience Timeline (11 internships &amp; engineering roles)</b></summary>
+  <summary><b>Open Full Mission Log — 11 Internships &amp; Engineering Roles</b></summary>
   <br />
   <table width="100%">
     <thead>
@@ -351,19 +370,43 @@
 
 <br />
 
-<!-- ======================== FOOTER ======================== -->
-<a href="https://www.linkedin.com/in/suyash-shukla-765245333/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="Connect with Suyash Shukla" src="./assets/footer-dark.svg" width="100%" />
-  </picture>
-</a>
+<!-- ======================== CINEMATIC FOOTER & CTA GRID ======================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Let's build something resilient, intelligent, and hard to break." src="./assets/footer-dark.svg" width="100%" />
+</picture>
 
-<sub>
-  Fastest way to reach me: <a href="https://www.linkedin.com/in/suyash-shukla-765245333/"><b>LinkedIn</b></a> ·
-  Full showcase: <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/"><b>Portfolio</b></a> ·
-  Direct mail: <a href="mailto:suyash.shukla911@gmail.com"><b>suyash.shukla911@gmail.com</b></a>
-</sub>
+<table width="100%">
+  <tr>
+    <td width="33.3%">
+      <a href="https://www.linkedin.com/in/suyash-shukla-765245333/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-linkedin-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cta-linkedin-light.svg" />
+          <img alt="Connect on LinkedIn" src="./assets/cta-linkedin-dark.svg" width="268" />
+        </picture>
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-portfolio-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cta-portfolio-light.svg" />
+          <img alt="Explore Live Portfolio" src="./assets/cta-portfolio-dark.svg" width="268" />
+        </picture>
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="mailto:suyash.shukla911@gmail.com">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-email-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cta-email-light.svg" />
+          <img alt="Send Direct Email" src="./assets/cta-email-dark.svg" width="268" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
