@@ -20,7 +20,7 @@
   <a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/assets/resume/Suyash-Shukla-Resume.pdf">
     <img alt="Resume PDF" src="https://img.shields.io/badge/RESUME-DOWNLOAD_PDF-A695FF?style=flat-square&labelColor=101722&logo=adobeacrobatreader&logoColor=A695FF" />
   </a>
-  <a href="https://www.linkedin.com/in/suyash-shukla-765245333/">
+  <a href="https://www.linkedin.com/in/suyashshukla911/">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-CONNECT-18BEDA?style=flat-square&labelColor=101722&logo=linkedin&logoColor=18BEDA" />
   </a>
   <a href="mailto:suyash.shukla911@gmail.com">
@@ -381,7 +381,7 @@
 <table width="100%">
   <tr>
     <td width="33.3%">
-      <a href="https://www.linkedin.com/in/suyash-shukla-765245333/">
+      <a href="https://www.linkedin.com/in/suyashshukla911/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-linkedin-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/cta-linkedin-light.svg" />

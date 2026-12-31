@@ -18,7 +18,7 @@ Go to **https://github.com/settings/profile** and update:
 - **Company:** `Thaejus Aerodyne`
 - **Website:** `https://suyashshukla911.github.io/suyash-shukla-portfolio/`
 - **Social Accounts:**
-  - LinkedIn: `https://www.linkedin.com/in/suyash-shukla-765245333/`
+  - LinkedIn: `https://www.linkedin.com/in/suyashshukla911/`
   - Credly: `https://www.credly.com/users/suyash-shukla.bd916d29`
   - Unstop: `https://unstop.com/u/suyasshu6615`
   - Public Email: `suyash.shukla911@gmail.com` *(optional — already linked in README)*
