@@ -9,10 +9,10 @@
       <stop offset="100%" stop-color="#59E6FF" stop-opacity="0"/>
     </linearGradient>
     <style>
-      .ring-fill { stroke-dasharray: 238.76; stroke-dashoffset: 92.89; animation: ringIn 1.4s ease-out; }
+      .ring-fill { stroke-dasharray: 238.76; stroke-dashoffset: 91.58; animation: ringIn 1.4s ease-out; }
       @keyframes ringIn {
         from { stroke-dashoffset: 238.76; }
-        to { stroke-dashoffset: 92.89; }
+        to { stroke-dashoffset: 91.58; }
       }
     </style>
   </defs>
@@ -29,21 +29,21 @@
     <circle cx="0" cy="0" r="38" fill="none" stroke="#151F2B" stroke-width="7.5"/>
     <circle cx="0" cy="0" r="38" fill="none" stroke="url(#stRing-dark)" stroke-width="7.5" stroke-linecap="round"
             transform="rotate(-90)" class="ring-fill"/>
-    <text x="0" y="3" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F5F8FC">223</text>
+    <text x="0" y="3" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F5F8FC">225</text>
     <text x="0" y="18" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" letter-spacing="0.6" fill="#748397">CONTRIBS/YR</text>
   </g>
 
   <!-- KPI tiles -->
-  <g transform="translate(148, 48)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">PUBLIC REPOS</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#59E6FF">43</text></g><g transform="translate(272, 48)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">TOTAL STARS</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F5C76A">1</text></g><g transform="translate(148, 96)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">FOLLOWERS</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#A695FF">1</text></g><g transform="translate(272, 96)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">STREAK / BEST</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#59D68A">3d / 8d</text></g>
+  <g transform="translate(148, 48)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">PUBLIC REPOS</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#59E6FF">43</text></g><g transform="translate(272, 48)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">TOTAL STARS</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F5C76A">1</text></g><g transform="translate(148, 96)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">FOLLOWERS</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#A695FF">1</text></g><g transform="translate(272, 96)"><rect width="116" height="40" rx="8" fill="#0B1018" stroke="#273548" stroke-width="0.9"/><text x="10" y="15" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" letter-spacing="0.7" fill="#748397">STREAK / BEST</text><text x="10" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#59D68A">1d / 8d</text></g>
 
   <!-- 12-month sparkline -->
   <text x="22" y="150" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6" letter-spacing="0.7" fill="#748397">12-MONTH VELOCITY</text>
   <text x="386" y="150" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6" fill="#59E6FF">PEAK 18/DAY</text>
-  <path d="M 22.0,186.0 L 55.1,175.7 L 88.2,182.6 L 121.3,186.0 L 154.4,186.0 L 187.5,186.0 L 220.5,186.0 L 253.6,186.0 L 286.7,164.8 L 319.8,156.0 L 352.9,186.0 L 386.0,181.3 L 386.0,186.0 L 22.0,186.0 Z" fill="url(#stArea-dark)"/>
-  <path d="M 22.0,186.0 L 55.1,175.7 L 88.2,182.6 L 121.3,186.0 L 154.4,186.0 L 187.5,186.0 L 220.5,186.0 L 253.6,186.0 L 286.7,164.8 L 319.8,156.0 L 352.9,186.0 L 386.0,181.3" fill="none" stroke="#59E6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="386.0" cy="181.3" r="3.4" fill="#59E6FF" stroke="#101722" stroke-width="1.5"/>
+  <path d="M 22.0,186.0 L 55.1,175.7 L 88.2,182.6 L 121.3,186.0 L 154.4,186.0 L 187.5,186.0 L 220.5,186.0 L 253.6,186.0 L 286.7,164.8 L 319.8,156.0 L 352.9,186.0 L 386.0,180.7 L 386.0,186.0 L 22.0,186.0 Z" fill="url(#stArea-dark)"/>
+  <path d="M 22.0,186.0 L 55.1,175.7 L 88.2,182.6 L 121.3,186.0 L 154.4,186.0 L 187.5,186.0 L 220.5,186.0 L 253.6,186.0 L 286.7,164.8 L 319.8,156.0 L 352.9,186.0 L 386.0,180.7" fill="none" stroke="#59E6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="386.0" cy="180.7" r="3.4" fill="#59E6FF" stroke="#101722" stroke-width="1.5"/>
 
   <!-- Footer -->
   <line x1="20" y1="196" x2="388" y2="196" stroke="#273548" stroke-width="0.7"/>
-  <text x="20" y="209" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.2" fill="#748397">Synced Dec 30, 2026 · GitHub Actions</text>
+  <text x="20" y="209" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.2" fill="#748397">Synced Dec 31, 2026 · GitHub Actions</text>
 </svg>
