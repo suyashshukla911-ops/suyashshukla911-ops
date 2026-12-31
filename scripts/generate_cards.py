@@ -233,11 +233,11 @@ def fetch_live_data(username: str, token: str) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Verified seed fallback (based strictly on observed suyashshukla911-ops totals)
+# Verified seed fallback (based strictly on observed suyashshukla911 totals)
 # ---------------------------------------------------------------------------
 
 def build_seed_data() -> dict:
-    # Observed totals from https://github.com/suyashshukla911-ops (Dec 28, 2026):
+    # Observed totals from https://github.com/suyashshukla911 (Dec 28, 2026):
     # - 42 public repositories, 216 contributions in last year, 7 stars, 1 follower
     # - Repo primary language counts across the 39 repos with a detected language:
     #   Python: 30 (76.9%), JavaScript: 4 (10.3%), HTML: 2 (5.1%),
@@ -298,7 +298,7 @@ def build_seed_data() -> dict:
     ]
 
     return {
-        "username": "suyashshukla911-ops",
+        "username": "suyashshukla911",
         "contributions": 216,
         "repos": 42,
         "stars": 7,
@@ -605,7 +605,7 @@ def build_activity_card(data: dict, mode: str) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", action="store_true", help="Render initial preview cards without calling GitHub API")
-    parser.add_argument("--username", default=os.getenv("GITHUB_USERNAME", "suyashshukla911-ops"))
+    parser.add_argument("--username", default=os.getenv("GITHUB_USERNAME", "suyashshukla911"))
     args = parser.parse_args()
 
     token = os.getenv("GITHUB_TOKEN", "").strip()

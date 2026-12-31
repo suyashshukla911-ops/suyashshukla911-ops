@@ -1,7 +1,7 @@
-﻿<#
+<#
 .SYNOPSIS
   Batch-updates repository About descriptions, live homepage URLs, and GitHub Topics
-  for suyashshukla911-ops using the official GitHub CLI (`gh`).
+  for suyashshukla911 using the official GitHub CLI (`gh`).
 
 .EXAMPLE
   .\scripts\optimize_repos.ps1 -DryRun
@@ -11,7 +11,7 @@ param(
   [switch]$DryRun
 )
 
-$Owner = "suyashshukla911-ops"
+$Owner = "suyashshukla911"
 
 $Repos = @(
   @{
@@ -35,7 +35,7 @@ $Repos = @(
   @{
     Name = "suyash-shukla-portfolio"
     Desc = "Personal Cybersecurity, AI & Embedded Engineering portfolio featuring constellation UI, live web demos (AeroStrike Pinball, ChessMind AI) & case studies."
-    Homepage = "https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/"
+    Homepage = "https://suyashshukla911.github.io/suyash-shukla-portfolio/"
     Topics = @("portfolio", "github-pages", "cybersecurity", "artificial-intelligence", "javascript", "html-css")
   },
   @{
@@ -53,13 +53,13 @@ $Repos = @(
   @{
     Name = "AeroStrike_Pinball_v9"
     Desc = "Arcade pinball engine built in Python with Pygbag WebAssembly browser deployment."
-    Homepage = "https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/games/aerostrike/build/web/index.html"
+    Homepage = "https://suyashshukla911.github.io/suyash-shukla-portfolio/games/aerostrike/build/web/index.html"
     Topics = @("python", "pygame", "pygbag", "webassembly", "game-dev", "pinball")
   },
   @{
     Name = "Chess_AI"
     Desc = "ChessMind AI engine with playable browser build hosted inside my portfolio."
-    Homepage = "https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/AI/chessmind/web/index.html"
+    Homepage = "https://suyashshukla911.github.io/suyash-shukla-portfolio/AI/chessmind/web/index.html"
     Topics = @("chess", "game-ai", "artificial-intelligence", "python")
   },
   @{

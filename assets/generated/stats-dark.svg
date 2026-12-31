@@ -22,7 +22,7 @@
 
   <!-- Header -->
   <text x="20" y="29" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="1.0" fill="#59E6FF">&gt;_ GITHUB COMMAND CENTER</text>
-  <text x="388" y="29" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#748397">@suyashshukla911-ops</text>
+  <text x="388" y="29" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#748397">@suyashshukla911</text>
 
   <!-- Ring -->
   <g transform="translate(76, 94)">

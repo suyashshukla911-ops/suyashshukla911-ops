@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ======================== HERO BANNER ======================== -->
-<a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/">
+<a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v2-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v2-light.svg" />
@@ -12,11 +12,12 @@
 <br />
 
 <!-- ======================== ACTION & SOCIAL BAR ======================== -->
+<p><sub><b>Suyash Shukla</b> (<code>@suyashshukla911</code> · Suyash Shukla 911) · M.Sc. AI &amp; Cybersecurity, St. Joseph's University, Bengaluru</sub></p>
 <p>
-  <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/">
+  <a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/">
     <img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-59E6FF?style=flat-square&labelColor=101722&logo=googlechrome&logoColor=59E6FF" />
   </a>
-  <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/assets/resume/Suyash-Shukla-Resume.pdf">
+  <a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/assets/resume/Suyash-Shukla-Resume.pdf">
     <img alt="Resume PDF" src="https://img.shields.io/badge/RESUME-DOWNLOAD_PDF-A695FF?style=flat-square&labelColor=101722&logo=adobeacrobatreader&logoColor=A695FF" />
   </a>
   <a href="https://www.linkedin.com/in/suyash-shukla-765245333/">
@@ -58,7 +59,7 @@
 
 <!-- ======================== INSIDE THE LAB (ANIMATED WORKSHOP) ======================== -->
 <h3 align="left"><code>&gt;_</code> Inside the Lab</h3>
-<a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/">
+<a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/workshop-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/workshop-light.svg" />
@@ -91,7 +92,7 @@
 <table width="100%">
   <tr>
     <td width="50%">
-      <a href="https://github.com/suyashshukla911-ops/rakshak_threat_detection">
+      <a href="https://github.com/suyashshukla911/rakshak_threat_detection">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/sentinel-ai-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/sentinel-ai-light.svg" />
@@ -111,7 +112,7 @@
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/suyashshukla911-ops/Autonomous_Hackathon">
+      <a href="https://github.com/suyashshukla911/Autonomous_Hackathon">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/autonomous-hacks-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/autonomous-hacks-light.svg" />
@@ -131,7 +132,7 @@
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/suyashshukla911-ops/Vtol_Bserc">
+      <a href="https://github.com/suyashshukla911/Vtol_Bserc">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/vtol-sim-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/vtol-sim-light.svg" />
@@ -140,7 +141,7 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/games/aerostrike/build/web/index.html">
+      <a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/games/aerostrike/build/web/index.html">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/aerostrike-chess-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/aerostrike-chess-light.svg" />
@@ -154,11 +155,11 @@
 <p align="left">
   <sub>
     <b>Quick Links:</b>
-    <a href="https://github.com/suyashshukla911-ops/grevix_india-candle-ai">TrustGraph Source</a> ·
-    <a href="https://github.com/suyashshukla911-ops/phantom-droid-screen-share">Phantom-Droid Source</a> ·
-    <a href="https://github.com/suyashshukla911-ops/AeroStrike_Pinball_v9">AeroStrike Source</a> ·
-    <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/AI/chessmind/web/index.html">Play ChessMind AI</a> ·
-    <a href="https://github.com/suyashshukla911-ops/Chess_AI">Chess_AI Source</a>
+    <a href="https://github.com/suyashshukla911/grevix_india-candle-ai">TrustGraph Source</a> ·
+    <a href="https://github.com/suyashshukla911/phantom-droid-screen-share">Phantom-Droid Source</a> ·
+    <a href="https://github.com/suyashshukla911/AeroStrike_Pinball_v9">AeroStrike Source</a> ·
+    <a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/AI/chessmind/web/index.html">Play ChessMind AI</a> ·
+    <a href="https://github.com/suyashshukla911/Chess_AI">Chess_AI Source</a>
   </sub>
 </p>
 
@@ -203,9 +204,9 @@
 <h3 align="left"><code>&gt;_</code> Contribution Snake &amp; 3D Isometric City</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suyashshukla911-ops/suyashshukla911-ops/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suyashshukla911-ops/suyashshukla911-ops/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/suyashshukla911-ops/suyashshukla911-ops/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suyashshukla911/suyashshukla911/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suyashshukla911/suyashshukla911/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/suyashshukla911/suyashshukla911/output/github-snake-dark.svg" width="100%" />
 </picture>
 
 <details>
@@ -274,32 +275,32 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/suyashshukla911-ops/Ola_Predictive_Maintenance"><b>Ola_Predictive_Maintenance</b></a></td>
+      <td><a href="https://github.com/suyashshukla911/Ola_Predictive_Maintenance"><b>Ola_Predictive_Maintenance</b></a></td>
       <td><code>AI / FastAPI</code></td>
       <td>Fleet telemetry → service risk predictions, SQLite dashboard &amp; AI assistant</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/suyashshukla911-ops/smart-photo-frame"><b>smart-photo-frame</b></a></td>
+      <td><a href="https://github.com/suyashshukla911/smart-photo-frame"><b>smart-photo-frame</b></a></td>
       <td><code>ESP32 / IoT</code></td>
       <td>C++ digital frame with TFT, SD card, PIR sensor, I2S audio &amp; web dashboard</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/suyashshukla911-ops/Radhe-Stock-Market-Predictor"><b>Radhe-Stock-Market-Predictor</b></a></td>
+      <td><a href="https://github.com/suyashshukla911/Radhe-Stock-Market-Predictor"><b>Radhe-Stock-Market-Predictor</b></a></td>
       <td><code>FinTech ML</code></td>
       <td>Stock market prediction engine with Render-ready deployment config</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/suyashshukla911-ops/Fake-News-Detection-ML"><b>Fake-News-Detection-ML</b></a></td>
+      <td><a href="https://github.com/suyashshukla911/Fake-News-Detection-ML"><b>Fake-News-Detection-ML</b></a></td>
       <td><code>NLP / ML</code></td>
       <td>TF-IDF + Logistic Regression misinformation classifier (Elevate Labs)</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/suyashshukla911-ops/Churn_Prediction_System"><b>Churn_Prediction_System</b></a></td>
+      <td><a href="https://github.com/suyashshukla911/Churn_Prediction_System"><b>Churn_Prediction_System</b></a></td>
       <td><code>ML / Power BI</code></td>
       <td>Class-imbalance-aware churn classification (XGBoost / SMOTE) &amp; BI insights</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/suyashshukla911-ops/raejus-brutalist"><b>raejus-brutalist</b></a></td>
+      <td><a href="https://github.com/suyashshukla911/raejus-brutalist"><b>raejus-brutalist</b></a></td>
       <td><code>Svelte / Web</code></td>
       <td>Brutalist frontend engineering showcase built with Svelte</td>
     </tr>
@@ -389,7 +390,7 @@
       </a>
     </td>
     <td width="33.3%">
-      <a href="https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/">
+      <a href="https://suyashshukla911.github.io/suyash-shukla-portfolio/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-portfolio-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/cta-portfolio-light.svg" />

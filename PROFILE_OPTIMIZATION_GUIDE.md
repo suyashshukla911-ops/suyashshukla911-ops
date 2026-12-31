@@ -1,4 +1,4 @@
-# GitHub Profile Optimization Playbook — `@suyashshukla911-ops`
+# GitHub Profile Optimization Playbook — `@suyashshukla911`
 
 This guide completes the **profile-level** and **repository-level** optimizations that live outside `README.md` (which recruiters and GitHub search weigh heavily).
 
@@ -16,7 +16,7 @@ Go to **https://github.com/settings/profile** and update:
   ```
 - **Location:** `Bengaluru, India`
 - **Company:** `Thaejus Aerodyne`
-- **Website:** `https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/`
+- **Website:** `https://suyashshukla911.github.io/suyash-shukla-portfolio/`
 - **Social Accounts:**
   - LinkedIn: `https://www.linkedin.com/in/suyash-shukla-765245333/`
   - Credly: `https://www.credly.com/users/suyash-shukla.bd916d29`
@@ -51,7 +51,7 @@ Your account currently has **42 public repositories**, including several interns
 | `rakshak_threat_detection` | Add topics, About description, MIT `LICENSE`, screenshots/architecture diagram |
 | `grevix_india-candle-ai` | Add live URL (`https://grevix-india-candle-ai.onrender.com/`) to About, topics, MIT `LICENSE` |
 | `Autonomous_Hackathon` | Add About description (`Top 40/700`), topics, MIT `LICENSE` |
-| `suyash-shukla-portfolio` | Add live URL (`https://suyashshukla911-ops.github.io/suyash-shukla-portfolio/`), write a concise `README.md` with screenshot, add topics |
+| `suyash-shukla-portfolio` | Add live URL (`https://suyashshukla911.github.io/suyash-shukla-portfolio/`), write a concise `README.md` with screenshot, add topics |
 | `phantom-droid-screen-share` | Add live URL (`https://phantom-droid-screen-share.onrender.com`), topics, About description |
 | `Vtol_Bserc` | Add About description, topics, flight plot screenshot, MIT `LICENSE` |
 | `Chess_AI` | **Currently has no README/About** — add README linking to live web build + topics |
@@ -70,18 +70,18 @@ Your account currently has **42 public repositories**, including several interns
 
 ## 4. Publishing & Enabling Automated Workflows
 
-1. **Create the special profile repository:** `suyashshukla911-ops/suyashshukla911-ops` (Public, **do not** initialize with a README/license).
+1. **Create the special profile repository:** `suyashshukla911/suyashshukla911` (Public, **do not** initialize with a README/license).
 2. **Push this directory to `main`:**
    ```powershell
-   cd "C:\Users\Suyash Shukla\.gemini\antigravity\scratch\suyashshukla911-ops"
+   cd "C:\Users\Suyash Shukla\.gemini\antigravity\scratch\suyashshukla911"
    git init -b main
    git add .
    git commit -m "feat: launch redesigned animated GitHub profile README"
-   git remote add origin https://github.com/suyashshukla911-ops/suyashshukla911-ops.git
+   git remote add origin https://github.com/suyashshukla911/suyashshukla911.git
    git push -u origin main
    ```
 3. **Enable GitHub Actions Write Permissions:**
-   Go to `https://github.com/suyashshukla911-ops/suyashshukla911-ops/settings/actions` → **Workflow permissions** → select **Read and write permissions** → **Save**.
+   Go to `https://github.com/suyashshukla911/suyashshukla911/settings/actions` → **Workflow permissions** → select **Read and write permissions** → **Save**.
 4. **Trigger all 3 workflows once** from the **Actions** tab (they also run automatically every night):
    - `Update Profile Telemetry Cards` → replaces the seeded SVGs in `assets/generated/` with 100% live GitHub GraphQL stats, byte-weighted languages, and exact 365-day contribution matrix.
    - `Generate Contribution Snake` → creates the `output` branch with custom obsidian-cyan & parchment-teal snake animations.

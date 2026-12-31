@@ -695,7 +695,7 @@ def build_footer_v2(mode: str) -> str:
       <text x="300" y="19" text-anchor="middle" font-family="{FONT_MONO}" font-size="9.8" letter-spacing="0.6" fill="{t["text_sub"]}">CYBERSECURITY  ·  ARTIFICIAL INTELLIGENCE  ·  EMBEDDED SYSTEMS  ·  REPLY &lt; 24H</text>
     </g>
 
-    <text x="415" y="213" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.6" letter-spacing="1.0" fill="{t["text_sub"]}">TRANSMISSION FROM BENGALURU, INDIA  ·  @SUYASHSHUKLA911-OPS</text>
+    <text x="415" y="213" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.6" letter-spacing="1.0" fill="{t["text_sub"]}">TRANSMISSION FROM BENGALURU, INDIA  ·  @SUYASHSHUKLA911</text>
   </g>
 
   <rect x="1" y="1" width="828" height="224" rx="16" fill="none" stroke="{t["border"]}" stroke-width="1.2"/>
